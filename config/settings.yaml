@@ -1,0 +1,53 @@
+# Application Settings
+app:
+  name: "AI Meeting Assistant"
+  version: "1.0.0"
+  log_level: "INFO"
+
+# Meeting Configuration
+meeting:
+  summary_interval_seconds: 60
+  max_context_tokens: 4000
+  auto_join: true
+
+# Transcription Settings
+transcription:
+  language: "en"
+  model: "nova-2"
+  enable_diarization: true
+  enable_punctuation: true
+  interim_results: true
+  utterance_end_ms: 1000
+
+# LLM Settings
+llm:
+  provider: "groq"
+  model: "llama-3.3-70b-versatile"
+  temperature: 0.3
+  max_tokens: 1024
+  streaming: true
+
+# Memory Management
+memory:
+  window_size_minutes: 10
+  max_transcript_chars: 50000
+  enable_summarization: true
+  summarize_after_minutes: 5
+
+# Speaker Diarization
+diarization:
+  enabled: true
+  max_speakers: 10
+  min_speaker_duration_ms: 100
+
+# Interruption Handling
+interruption:
+  enabled: true
+  overlap_threshold_ms: 200
+  log_interruptions: true
+
+# Output Settings
+output:
+  show_timestamps: true
+  show_speaker_labels: true
+  export_format: "markdown"

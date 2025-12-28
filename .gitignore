@@ -1,0 +1,15 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.pytest_cache/
+
+# Logs
+logs/
+meeting_export_*.md
+
+# OS
+.DS_Store
